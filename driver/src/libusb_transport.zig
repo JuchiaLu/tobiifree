@@ -23,7 +23,7 @@ pub const LibusbTransport = struct {
     const LIBUSB_ERROR_NO_DEVICE: c_int = -4;
 
     const VID: u16 = 0x2104;
-    const PIDS = [_]u16{ 0x0313, 0x031e, 0x0127 };
+    const PIDS = [_]u16{ 0x0313, 0x031e, 0x0128 };
     const EP_IN: u8 = 0x83;
     const EP_OUT: u8 = 0x05;
 

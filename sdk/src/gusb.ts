@@ -40,7 +40,7 @@ interface GUsbModule {
 }
 
 export const TOBII_VID = 0x2104;
-export const TOBII_PIDS = [0x0313, 0x031e, 0x0127] as const;
+export const TOBII_PIDS = [0x0313, 0x031e, 0x0128] as const;
 export const TOBII_PID_RUNTIME = TOBII_PIDS[0];
 const INTERFACE = 0;
 const EP_IN = 0x83;   // endpoint 3, IN direction

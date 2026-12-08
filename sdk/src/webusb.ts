@@ -11,7 +11,7 @@ const log = (...args: unknown[]) => console.log('[webusb]', ...args);
 const logErr = (...args: unknown[]) => console.error('[webusb]', ...args);
 
 export const TOBII_VID = 0x2104;
-export const TOBII_PIDS = [0x0313, 0x031e, 0x0127] as const;
+export const TOBII_PIDS = [0x0313, 0x031e, 0x0128] as const;
 export const TOBII_PID_RUNTIME = TOBII_PIDS[0];
 const INTERFACE = 0;
 const EP_IN = 3;   // hw 0x83
